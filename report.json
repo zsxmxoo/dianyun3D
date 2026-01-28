@@ -1,0 +1,22 @@
+{
+  "input_path": "stl\\skin.stl",
+  "output_path": "stl\\skin_clean.stl",
+  "repaired": true,
+  "before": {
+    "vertices": 194,
+    "faces": 404,
+    "components": 1,
+    "watertight": true,
+    "volume": 285563.29475112533,
+    "area": 384382.33248563827
+  },
+  "after": {
+    "vertices": 194,
+    "faces": 404,
+    "components": 1,
+    "watertight": true,
+    "volume": 285563.29475112585,
+    "area": 384382.3324856382
+  },
+  "removed_components": 0
+}
